@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que una hoja de papel puede almacenar energía como una batería?",
+    "prompt_imagen": "close-up of a single sheet of white paper placed on a wooden table, soft natural lighting, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Investigadores japoneses diseñaron una batería de papel usando fibras de celulosa y una tinta conductora.",
+    "prompt_imagen": "laboratory bench with a thin transparent battery film on paper, scientific equipment blurred in background, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "La celulosa actúa como separador y soporte estructural, mientras que la tinta contiene nanopartículas de óxido de manganeso.",
+    "prompt_imagen": "microscopic view of cellulose fibers coated with orange manganese oxide nanoparticles, scientifically accurate, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Esta combinación permite cargar y descargar la batería cientos de veces sin perder capacidad.",
+    "prompt_imagen": "graphical illustration of charge‑discharge cycles on a simple line chart, stylized but without any text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Lo sorprendente: puede mantenerse operativa durante más de 5 años sin necesidad de reemplazar componentes.",
+    "prompt_imagen": "stack of paper batteries aging on a shelf, subtle yellowing indicating time passing, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Su bajo costo y flexibilidad la hacen ideal para sensores desechables y dispositivos médicos implantables.",
+    "prompt_imagen": "tiny flexible paper battery attached to a wearable health sensor on a human wrist, anatomically accurate, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Si te sorprendió este dato, suscríbete a CienciaMente y comenta qué otra tecnología te gustaría conocer.",
+    "prompt_imagen": "hand pressing a like button on a smartphone screen displaying a short video, bright colors, realistic proportions, high detail, no text, no words, no logos, no icons"
+  }
+]
