@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que la primera foto a color no necesitó película ni sensores, sino tres fotos en blanco y negro?",
+    "prompt_imagen": "close-up of a vintage 19th century photography studio with wooden table, glass plate camera, and three sepia-toned printed photos stacked, realistic lighting, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "En 1861, el físico James Clerk Maxwell ideó un método usando filtros rojo, verde y azul.",
+    "prompt_imagen": "portrait of James Clerk Maxwell in Victorian attire holding three colored glass filters (red, green, blue) on a table, scientifically accurate, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Tomó tres exposiciones separadas de la misma escena, cada una filtrada por uno de los colores.",
+    "prompt_imagen": "triptych showing three identical outdoor scenes, each photographed through a red, green, or blue filter, black‑and‑white image on each panel, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Luego proyectó cada foto a través del mismo filtro correspondiente sobre una pantalla.",
+    "prompt_imagen": "darkroom setup with three slide projectors each casting red, green, and blue light onto a white screen, shadows visible, realistic lighting, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Al superponerse, los colores se combinaron y surgió la primera imagen a color real.",
+    "prompt_imagen": "vivid color photograph of a garden scene emerging from overlapping red, green, and blue light beams on a screen, realistic colors, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Este experimento sentó las bases de la fotografía moderna y los televisores de colores.",
+    "prompt_imagen": "timeline illustration showing a 19th century camera evolving into a modern DSLR and a flat‑screen TV, simplified icons, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Si te sorprendió este dato, sigue a CienciaMente y cuéntanos cuál fue la primera foto que viste en color.",
+    "prompt_imagen": "young person holding a smartphone, smiling, with a thought bubble showing a vintage color photograph, realistic proportions, high detail, no text, no words, no logos, no icons"
+  }
+]
