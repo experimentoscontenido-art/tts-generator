@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que la cara oculta de la Luna tiene una corteza mucho más gruesa que la que vemos desde la Tierra?",
+    "prompt_imagen": "close-up view of the Moon's far side surface with visible cratered terrain, high detail, realistic lighting, scientifically accurate, no text, no logos, no icons"
+  },
+  {
+    "texto": "Los datos de misiones como GRAIL revelan que la corteza lunar en esa zona mide hasta 20 km más que en el lado cercano.",
+    "prompt_imagen": "cross‑section illustration of the Moon showing a thicker crust on the far side, color‑coded layers, high detail, scientifically accurate, no text, no logos, no icons"
+  },
+  {
+    "texto": "Esta diferencia se explica principalmente por procesos internos durante la formación del Sistema Solar, como el enfriamiento desigual y la cristalización del magma, más que por la cantidad de impactos.",
+    "prompt_imagen": "artist’s rendering of early Moon with magma ocean solidifying, showing thicker crust forming on the far side, realistic, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Además, el lado alejado conserva más material del manto interno, lo que indica una historia geológica distinta.",
+    "prompt_imagen": "schematic of Moon interior highlighting mantle material exposed on far side, scientifically accurate, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Esta gruesa corteza retiene más calor interno, creando diferencias térmicas que mantienen áreas más frías y estables en la cara oculta.",
+    "prompt_imagen": "thermal map of the Moon showing cooler average temperatures on the far side, realistic color scale, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Los científicos usan esta información para comprender mejor la formación de la Tierra‑Luna y la evolución temprana del Sistema Solar.",
+    "prompt_imagen": "scientists in a modern control room analyzing lunar data on large screens, realistic, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Si te sorprendió este dato, sigue a CienciaMente y comenta cuál otro misterio lunar te gustaría descubrir.",
+    "prompt_imagen": "person looking up at the night sky with a prominent Moon, dreamy atmosphere, realistic, high detail, no text, no logos, no icons"
+  }
+]
