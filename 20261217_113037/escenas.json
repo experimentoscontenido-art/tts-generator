@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que en el vacío del espacio el calor no se mueve como en la Tierra?",
+    "prompt_imagen": "astronauta flotando en la oscuridad del espacio, rodeado de estrellas, mirando hacia la cámara, high detail, realistic, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "En la Tierra, el calor se transfiere por conducción, convección y radiación.",
+    "prompt_imagen": "illustration showing three distinct arrows emanating from a heated object, each arrow styled differently to represent conduction, convection, and radiation, scientifically accurate, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "En el vacío no hay moléculas, así que la conducción y la convección son imposibles.",
+    "prompt_imagen": "empty vacuum space with two metal plates separated by a visible gap, no particles visible, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Solo la radiación electromagnética puede transportar energía térmica allí.",
+    "prompt_imagen": "waves of electromagnetic radiation radiating outward from a hot object into empty space, visualized as glowing lines, scientifically accurate, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Por eso, un astronauta expuesto al Sol se calienta rápidamente, mientras su sombra sigue helada.",
+    "prompt_imagen": "astronaut in white suit standing half in bright sunlight, half in deep shadow, stark contrast of heat and cold, realistic, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Este fenómeno también explica por qué los satélites usan paneles térmicos para equilibrar su temperatura.",
+    "prompt_imagen": "satellite with reflective thermal control panels orbiting Earth, showing sunlight hitting one side and shade on the other, high detail, realistic, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "¿Te sorprendió? Déjanos tu comentario y sigue a CienciaMente para más misterios del universo.",
+    "prompt_imagen": "close‑up of a hand tapping a like button on a mobile screen, realistic, high detail, no text, no words, no logos, no icons"
+  }
+]
