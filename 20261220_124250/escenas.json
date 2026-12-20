@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que estudiar 8 horas seguidas puede ser menos efectivo que dedicar 30 minutos al día durante una semana?",
+    "prompt_imagen": "a realistic analog clock with the 8‑hour segment highlighted, placed beside a weekly calendar where each day shows a 30‑minute study block, soft natural lighting, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Este fenómeno se llama efecto de espaciamiento: nuestro cerebro consolida mejor la información cuando la exposición está distribuida en el tiempo.",
+    "prompt_imagen": "detailed anatomical brain illustration, neural pathways lighting up at spaced intervals, realistic proportions, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Cuando estudias una sola vez, solo se forman recuerdos frágiles que desaparecen rápidamente.",
+    "prompt_imagen": "single study session represented by a fading memory bubble, realistic style, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Al espaciar, cada revisión reactiva las neuronas, fortaleciendo las sinapsis y creando recuerdos duraderos.",
+    "prompt_imagen": "neurons forming stronger connections with each repeated flash, scientifically accurate, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Un estudio encontró que estudiantes que repasaban 5 minutos al día durante 4 semanas recordaban aproximadamente un 50 % más que quienes estudiaban 2 horas en una sola sesión antes del examen.",
+    "prompt_imagen": "simple bar graph comparing retention percentages between daily short sessions and a single long session, realistic style, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Aplica la regla 20‑10‑20: 20 minutos de estudio, 10 minutos de descanso, y repite la sesión al día siguiente.",
+    "prompt_imagen": "illustration of a study timer showing 20 min work, 10 min break, and an arrow indicating repetition the next day, realistic, high detail, no text, no logos, no icons"
+  },
+  {
+    "texto": "Prueba este hábito y cuéntanos en los comentarios cuánto mejoró tu recuerdo. Síguenos para más trucos de aprendizaje y curiosidades científicas.",
+    "prompt_imagen": "person smiling while holding a notebook, background of bookshelves, realistic lighting, high detail, no text, no logos, no icons"
+  }
+]
