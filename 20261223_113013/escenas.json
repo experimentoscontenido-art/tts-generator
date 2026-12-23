@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que algunas células inmunes pueden “recordar” una infección sin ser linfocitos?",
+    "prompt_imagen": "close-up of a vibrant immune cell (natural killer cell) with glowing outlines, realistic proportions, high detail, scientifically accurate, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Los linfocitos T y B son famosos por su memoria, pero también lo hacen las células NK y los macrófagos.",
+    "prompt_imagen": "illustration of a natural killer cell and a macrophage side by side, each with subtle memory symbols like faint light trails, anatomically accurate, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Después de una primera infección, estas células cambian su epigenética, lo que les permite responder más rápido la próxima vez.",
+    "prompt_imagen": "microscopic view of DNA strands inside a macrophage nucleus, with colored epigenetic marks, scientifically accurate, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Este fenómeno se llama “memoria innata” y está demostrado en estudios con ratones y en humanos.",
+    "prompt_imagen": "laboratory scene showing a scientist observing cultured immune cells under a microscope, realistic, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "La memoria innata ayuda a controlar infecciones recurrentes y mejora la respuesta a vacunas no específicas.",
+    "prompt_imagen": "diagram of a simplified immune response timeline, highlighting faster activation of NK cells on second exposure, scientifically accurate, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Además, se está investigando cómo entrenar esta memoria para combatir enfermedades crónicas.",
+    "prompt_imagen": "research lab with a whiteboard showing schematic of trained innate immunity, realistic, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Si te sorprendió este dato, sigue a CienciaMente y cuéntanos: ¿conocías la memoria innata? Más curiosidades llegan pronto.",
+    "prompt_imagen": "friendly scientist waving with a background of glowing immune cells, realistic proportions, high detail, no text, no words, no logos, no icons"
+  }
+]
