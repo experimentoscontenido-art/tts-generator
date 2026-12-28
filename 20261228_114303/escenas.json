@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que algunos reptiles del desierto tienen sorprendentes mecanismos para regular su temperatura corporal?",
+    "prompt_imagen": "close‑up of a desert horned lizard perched on sand, bright daylight, realistic proportions, scientifically accurate, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "El camaleón del desierto (Phrynosoma) posee un cuerpo aplanado y una corona de espinas que le ayuda a reflejar la radiación solar y a camuflarse.",
+    "prompt_imagen": "portrait of a Phrynosoma desert horned lizard with distinctive spines, desert background, anatomically accurate, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Cuando la temperatura ambiental supera los 45 °C, este lagarto regula su temperatura mediante conductancia térmica: su sangre caliente circula cerca de la superficie de la cabeza, facilitando la pérdida de calor.",
+    "prompt_imagen": "illustration of blood vessels near the head of a desert horned lizard, showing heat exchange, scientific diagram style, realistic, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "El flujo sanguíneo cercano a la piel funciona como un radiador natural, disipando calor al aire caliente del desierto sin requerir mucha evaporación.",
+    "prompt_imagen": "close‑up of the lizard's head with subtle heat waves radiating, realistic, scientifically accurate, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Además, abre sus fosas nasales y aumenta la ventilación bucal para favorecer la evaporación de humedad, contribuyendo a la reducción de su temperatura corporal.",
+    "prompt_imagen": "side view of the horned lizard breathing, nostrils slightly open, desert background, realistic proportions, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Esta combinación de conductancia térmica y evaporación le permite estar activo durante el día sin sobrecalentarse, cazando insectos y ocultándose entre la arena.",
+    "prompt_imagen": "horned lizard hunting a insect on hot sand, sun overhead, realistic, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "¿Conoces otra adaptación increíble de animales del desierto? Cuéntanos en los comentarios y sigue a CienciaMente para más curiosidades como esta.",
+    "prompt_imagen": "sunset desert scene with silhouettes of various desert animals, warm colors, realistic, high detail, no text, no words, no logos, no icons"
+  }
+]
