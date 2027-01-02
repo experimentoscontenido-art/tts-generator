@@ -1,0 +1,30 @@
+[
+  {
+    "texto": "¿Sabías que la lechuga que comen los astronautas sabe distinta a la de la Tierra?",
+    "prompt_imagen": "Close‑up of a fresh green lettuce leaf floating in microgravity, bright lighting, high detail, realistic proportions, scientifically accurate, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "En la Estación Espacial Internacional cultivan lechuga en jardines hidropónicos bajo luces LED.",
+    "prompt_imagen": "ISS interior with a compact hydroponic garden module, rows of lettuce seedlings, LED panels illuminating them, realistic, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "La ausencia de gravedad hace que las raíces crezcan en todas direcciones y la planta use menos energía para sostenerse.",
+    "prompt_imagen": "Scientific illustration of lettuce root system growing outward in zero‑gravity, anatomically accurate, high detail, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Sin la fuerza gravitacional, las células de la hoja son más pequeñas y la textura se vuelve más crujiente.",
+    "prompt_imagen": "Microscopic view of lettuce leaf cells, showing compact cell walls, realistic proportions, scientifically accurate, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "El sabor cambia porque las plantas producen más compuestos volátiles para protegerse del estrés del espacio.",
+    "prompt_imagen": "Molecule diagram of volatile compounds emitted by lettuce, colorful, high detail, scientifically accurate, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Los astronautas reportan que la lechuga del espacio tiene un toque más dulce y menos amargo que la terrestre.",
+    "prompt_imagen": "Astronaut in ISS suit holding a lettuce leaf, smiling, bright background, realistic, no text, no words, no logos, no icons"
+  },
+  {
+    "texto": "Así que la próxima vez que veas una ensalada, recuerda que el espacio también tiene su propio sabor. Síguenos para más curiosidades cósmicas.",
+    "prompt_imagen": "Space background with floating salad bowl, colorful vegetables, artistic, high detail, no text, no words, no logos, no icons"
+  }
+]
